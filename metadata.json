@@ -1,0 +1,6 @@
+{
+  "name": "Green Heights Egypt American Schools (GHE) Portal",
+  "description": "النظام الإداري والتعليمي المتكامل لمدارس جرين هايتس الأمريكية بمصر — إدارة الأذونات، الإجراءات التأديبية، الكنترول، والصلاحيات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
